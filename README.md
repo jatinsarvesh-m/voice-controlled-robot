@@ -4,6 +4,23 @@ A Python and Streamlit software simulation that interprets typed or spoken comma
 
 **Simulation notice:** This project does not control a physical robot, motors, or real obstacle sensors. Optional speech-to-text uses Google's online recognition service; typed commands work without it.
 
+## Dashboard Screenshots
+
+### Main dashboard
+![Voice-Controlled Robot dashboard](screenshots/dashboard.png)
+
+### Forward movement
+![Robot forward movement](screenshots/forward-movement.png)
+
+### Turning
+![Robot turning](screenshots/turning.png)
+
+### Voice command input
+![Voice command input](screenshots/voice-command.png)
+
+### Emergency stop
+![Emergency stop](screenshots/emergency-stop.png)
+
 ## Features
 - Natural-language mapping for forward, backward, left, right, and stop.
 - Optional microphone recording and speech-to-text.
