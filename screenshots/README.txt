@@ -1,0 +1,1 @@
+Place your dashboard screenshots in this folder.\n
